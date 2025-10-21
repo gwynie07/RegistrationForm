@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="Student's Registration.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        <form action="RegistrationSuccess.html" method="POST">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="full_name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email_address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="date_of_birth" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Details</legend>
+                <div class="form-group">
+                    <label for="course">Course Selection:</label>
+                    <select id="course" name="course_selection" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="IT">Industrial Technology</option>
+                        <option value="Educ">Education</option>
+                        <option value="HTM">Hospitality and Tourism Management</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male" class="radio-label">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female" class="radio-label">Female</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
